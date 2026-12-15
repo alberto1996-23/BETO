@@ -8,7 +8,7 @@ const projects = [
         title: "The Hyrule Archives",
         description: "A community-space website based on The Legend of Zelda games. Users can view games, favorite titles, react to games, and see recent public activity.",
         image: hyruleArchivesImage,
-        github: "https://github.com/alberto1996-23/Hyrule-Archives"
+        github: "https://hyrule-archives-b54e8.web.app/"
     },
     {
         title: "The Pika Joint",
